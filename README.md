@@ -64,5 +64,171 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Lokta is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://lokta.ai
+Lokta provides an agentic loan servicing platform offering comprehensive loan management software for NBFCs and fintech lenders. Its API enables integration of loan servicing, accounting, collections, partner payouts, and detailed reporting, facilitating seamless financial operations for loan service providers.
+
+**Areas:** Company · LoanManagement · FinTech · API · SaaS
+
+## Lokta on APIs.io
+
+Everything profiled for Lokta is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/lokta-ai/](https://apis.io/providers/lokta-ai/)** — or go straight to one of the APIs or properties below.
+
+### APIs (35)
+
+- [Lokta Accounting Setup API](https://apis.io/apis/lokta-ai/lokta-ai-accounting-setup-api/) — Accounting closures, rules and the financial-activity to ledger mappings.
+- [Lokta Audit Trail API](https://apis.io/apis/lokta-ai/lokta-ai-audit-trail-api/) — The record of who did what: search and retrieve audit entries.
+- [Lokta Authentication API](https://apis.io/apis/lokta-ai/lokta-ai-authentication-api/) — How a session begins: HTTP Basic authentication against the tenant.
+- [Lokta Business Date & Steps API](https://apis.io/apis/lokta-ai/lokta-ai-business-date-steps-api/) — The business date and the ordered business steps of the close-of-business run.
+- [Lokta Charges API](https://apis.io/apis/lokta-ai/lokta-ai-charges-api/) — Fee and penalty definitions that products and accounts draw from.
+- [Lokta Codes & Code Values API](https://apis.io/apis/lokta-ai/lokta-ai-codes-code-values-api/) — System and custom lookup lists that dropdowns are built from.
+- [Lokta Customers API](https://apis.io/apis/lokta-ai/lokta-ai-customers-api/) — The people and businesses who borrow: onboarding, identifiers, addresses, family members, charges and search.
+- [Lokta Data Tables API](https://apis.io/apis/lokta-ai/lokta-ai-data-tables-api/) — Custom fields: register data tables against entities and read or write their rows.
+- [Lokta Delinquency API](https://apis.io/apis/lokta-ai/lokta-ai-delinquency-api/) — Delinquency ranges and buckets: how overdue loans are classified for collections and early warning.
+- [Lokta Documents API](https://apis.io/apis/lokta-ai/lokta-ai-documents-api/) — Files attached to platform entities: upload, list, download.
+- [Lokta General Ledger API](https://apis.io/apis/lokta-ai/lokta-ai-general-ledger-api/) — The chart of accounts: ledger accounts assets, liabilities, income and expenses post to.
+- [Lokta Global Configuration API](https://apis.io/apis/lokta-ai/lokta-ai-global-configuration-api/) — Tenant-wide settings that change how the platform behaves.
+- [Lokta Hooks & Events API](https://apis.io/apis/lokta-ai/lokta-ai-hooks-events-api/) — Push changes out: webhooks and external event configuration.
+- [Lokta Interest Pause API](https://apis.io/apis/lokta-ai/lokta-ai-interest-pause-api/) — Pause interest accrual on a loan for a set period, and manage those pauses.
+- [Lokta Journal Entries API](https://apis.io/apis/lokta-ai/lokta-ai-journal-entries-api/) — Double-entry postings: search, create and reverse journal entries.
+- [Lokta Loan Accounts API](https://apis.io/apis/lokta-ai/lokta-ai-loan-accounts-api/) — A loan from application through closure: create, approve, disburse, and manage the account lifecycle.
+- [Lokta Loan Attribution API](https://apis.io/apis/lokta-ai/lokta-ai-loan-attribution-api/) — Attribute each loan to the partner that sourced it, and correct that attribution with a record.
+- [Lokta Loan Charges API](https://apis.io/apis/lokta-ai/lokta-ai-loan-charges-api/) — Fees and penalties on a live loan: add, pay, waive, adjust and reverse.
+- [Lokta Loan Products API](https://apis.io/apis/lokta-ai/lokta-ai-loan-products-api/) — The lending catalogue: product definitions, terms, charges and accounting mappings.
+- [Lokta Loan Rescheduling API](https://apis.io/apis/lokta-ai/lokta-ai-loan-rescheduling-api/) — Term changes to a live loan: reschedule requests, approvals and schedule variations.
+- [Lokta Loan Transactions API](https://apis.io/apis/lokta-ai/lokta-ai-loan-transactions-api/) — Money movements on a loan: repayments, adjustments, waivers, write-offs and their undo commands.
+- [Lokta Maker Checker API](https://apis.io/apis/lokta-ai/lokta-ai-maker-checker-api/) — Four-eye approval: review and act on commands waiting for a second person.
+- [Lokta Partner Invoicing API](https://apis.io/apis/lokta-ai/lokta-ai-partner-invoicing-api/) — Partner fee runs, draft invoices and invoices: generate, approve, pay and reverse.
+- [Lokta Payment Types API](https://apis.io/apis/lokta-ai/lokta-ai-payment-types-api/) — The payment instrument catalogue: cash, transfer, cheque and friends.
+- [Lokta Provisioning & Accruals API](https://apis.io/apis/lokta-ai/lokta-ai-provisioning-accruals-api/) — Provisioning criteria, categories and entries, plus periodic income accrual.
+- [Lokta Reports API](https://apis.io/apis/lokta-ai/lokta-ai-reports-api/) — The reporting engine: catalogue, parameters, and execution.
+- [Lokta Roles & Permissions API](https://apis.io/apis/lokta-ai/lokta-ai-roles-permissions-api/) — What a user may do: roles and the permission catalogue.
+- [Lokta Scheduler API](https://apis.io/apis/lokta-ai/lokta-ai-scheduler-api/) — Scheduled jobs: list, run, activate and inspect their history.
+- [Lokta Search API](https://apis.io/apis/lokta-ai/lokta-ai-search-api/) — Search across clients, loans and other records.
+- [Lokta Sourcing Partners API](https://apis.io/apis/lokta-ai/lokta-ai-sourcing-partners-api/) — The partners who source loans: onboarding, activation, bank accounts, contacts, documents, terms and state changes.
+- [Lokta Staff API](https://apis.io/apis/lokta-ai/lokta-ai-staff-api/) — Branch staff and loan officers.
+- [Lokta Tax on Charges API](https://apis.io/apis/lokta-ai/lokta-ai-tax-on-charges-api/) — Tax components and tax groups applied through charges.
+- [Lokta Tenant Info API](https://apis.io/apis/lokta-ai/lokta-ai-tenant-info-api/) — Read-only facts about the tenant the request is running against.
+- [Lokta Tenant Security API](https://apis.io/apis/lokta-ai/lokta-ai-tenant-security-api/) — Tenant OIDC configuration and two-factor authentication.
+- [Lokta User Management API](https://apis.io/apis/lokta-ai/lokta-ai-user-management-api/) — Application user accounts: creation, updates and passwords.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Lokta Agentic Access](https://apis.io/agentic-access/lokta-ai/lokta-ai-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetLoanProductsProductIdResponse](https://apis.io/schemas/lokta-ai/lokta-ai-get-loan-products-product-id-response/)
+- [GetLoanProductsTemplateResponse](https://apis.io/schemas/lokta-ai/lokta-ai-get-loan-products-template-response/)
+- [PostLoanProductsRequest](https://apis.io/schemas/lokta-ai/lokta-ai-post-loan-products-request/)
+- [PostLoanProductsV2Request](https://apis.io/schemas/lokta-ai/lokta-ai-post-loan-products-v2-request/)
+- [PutLoanProductsProductIdRequest](https://apis.io/schemas/lokta-ai/lokta-ai-put-loan-products-product-id-request/)
+- [PutLoanProductsV2ProductIdRequest](https://apis.io/schemas/lokta-ai/lokta-ai-put-loan-products-v2-product-id-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Lokta Ai Context](https://apis.io/jsonld/lokta-ai/lokta-ai-context/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Lokta Openapi Overlay](https://apis.io/overlays/lokta-ai/lokta-ai-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Lokta API Rules](https://apis.io/rules/lokta-ai/lokta-ai-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Lokta Authentication](https://apis.io/security/lokta-ai/lokta-ai-authentication/)
+- [Lokta Domain Security](https://apis.io/security/lokta-ai/lokta-ai-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Lokta Plans Pricing](https://apis.io/plans/lokta-ai/lokta-ai-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://lokta.ai)
+- [Documentation](https://developer.lokta.ai/)
+- [Getting started](https://developer.lokta.ai/guides/quickstart)
+- [API reference](https://developer.lokta.ai/)
+- [Pricing](https://lokta.ai/pricing/)
+- [Privacy policy](https://lokta.ai/privacy-policy/)
+
+## API Evangelist rating
+
+**Kin Score 52.4** — developing · rubric 0.30.0 · scored 2026-12-06
+
+| Facet | Score |
+|---|---|
+| Discoverability | 85.7 |
+| Contract quality | 64.2 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 51.7 |
+| Access clarity | 40.0 |
+
+**Agent readiness 39.9** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | verified |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 14.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/lokta-ai/](https://apis.io/providers/lokta-ai/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Lokta: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/lokta-ai/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
